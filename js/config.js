@@ -1,5 +1,5 @@
 /* ============================================================
- * SENSONICS '26 — Frontend Configuration
+ * Sensonics '27 — Frontend Configuration
  * ============================================================
  * This file is the single source of truth for all
  * environment-specific values.  Update here only.
@@ -20,7 +20,7 @@ const CONFIG = {
         "indhunatarajan31@oksbi",
 
     /* Symposium metadata */
-    SYMPOSIUM_NAME:  "Sensonics '26",
+    SYMPOSIUM_NAME:  "Sensonics '27",
     COLLEGE_NAME:    "Kongu Engineering College",
     DEPARTMENT_NAME: "Department of Electronics and Instrumentation Engineering",
 

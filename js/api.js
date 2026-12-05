@@ -1,5 +1,5 @@
 /* ============================================================
- * SENSONICS '26 — API Module
+ * Sensonics '27 — API Module
  *
  * All communication with the Google Apps Script backend
  * lives here.  Nothing else in the UI layer talks directly

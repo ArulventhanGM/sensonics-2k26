@@ -1,5 +1,5 @@
 /* ============================================================
- * SENSONICS '26 — Registration Module
+ * Sensonics '27 — Registration Module
  *
  * Converts the wizard's in-memory `state` object into the
  * exact payload shape that the Apps Script backend expects,
